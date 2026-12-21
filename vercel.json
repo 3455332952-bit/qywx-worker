@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "routes": [
+    { "src": "/wx(.*)", "dest": "/api/wx.js" }
+  ]
+}
